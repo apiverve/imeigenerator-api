@@ -1,6 +1,6 @@
 # IMEI Generator API - Dart/Flutter Client
 
-IMEI Generator creates valid International Mobile Equipment Identity (IMEI) numbers with proper Luhn checksum validation for mobile devices.
+IMEI Generator creates valid International Mobile Equipment Identity (IMEI) numbers with proper Luhn checksum validation for mobile devices. For QA, testing and sample data only; not for assigning to real devices.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_imeigenerator.svg)](https://pub.dev/packages/apiverve_imeigenerator)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_imeigenerator: ^1.2.6
+  apiverve_imeigenerator: ^1.2.7
 ```
 
 Then run:
