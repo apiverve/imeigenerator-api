@@ -1,6 +1,6 @@
 # [IMEI Generator API](https://apiverve.com/marketplace/imeigenerator?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-IMEI Generator creates valid International Mobile Equipment Identity (IMEI) numbers with proper Luhn checksum validation for mobile devices.
+IMEI Generator creates valid International Mobile Equipment Identity (IMEI) numbers with proper Luhn checksum validation for mobile devices. For QA, testing and sample data only; not for assigning to real devices.
 
 The IMEI Generator API provides a simple, reliable way to integrate imei generator functionality into your applications. Built for developers who need production-ready imei generator capabilities without the complexity of building from scratch.
 
