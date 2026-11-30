@@ -1,10 +1,10 @@
 [project]
 name = "apiverve-imeigenerator"
-version = "1.2.6"
+version = "1.2.7"
 authors = [
   { name="APIVerve", email="hello@apiverve.com" },
 ]
-description = "IMEI Generator creates valid International Mobile Equipment Identity (IMEI) numbers with proper Luhn checksum validation for mobile devices."
+description = "IMEI Generator creates valid International Mobile Equipment Identity (IMEI) numbers with proper Luhn checksum validation for mobile devices. For QA, testing and sample data only; not for assigning to real devices."
 keywords = ["imei generator", "mobile identifier", "device identifier", "imei number", "luhn checksum"]
 readme = "README.md"
 requires-python = ">=3.9"

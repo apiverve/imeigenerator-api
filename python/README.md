@@ -1,7 +1,7 @@
 IMEI Generator API
 ============
 
-IMEI Generator creates valid International Mobile Equipment Identity (IMEI) numbers with proper Luhn checksum validation for mobile devices.
+IMEI Generator creates valid International Mobile Equipment Identity (IMEI) numbers with proper Luhn checksum validation for mobile devices. For QA, testing and sample data only; not for assigning to real devices.
 
 
 [![PyPI version](https://img.shields.io/pypi/v/apiverve-imeigenerator.svg)](https://pypi.org/project/apiverve-imeigenerator/)
